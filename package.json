@@ -1,0 +1,50 @@
+{
+  "name": "@cloudprint/sdk",
+  "version": "0.1.1",
+  "description": "Official CloudPrint SDK for Node.js. Print PDFs and RAW labels, track print jobs, and manage customer accounts.",
+  "homepage": "https://cloudprint.me/",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./index.cjs",
+  "types": "./index.d.cts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./index.d.mts",
+        "default": "./index.mjs"
+      },
+      "require": {
+        "types": "./index.d.cts",
+        "default": "./index.cjs"
+      }
+    }
+  },
+  "files": [
+    "index.cjs",
+    "index.mjs",
+    "index.d.cts",
+    "index.d.mts",
+    "lib/",
+    "examples/",
+    "docs-images/"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "cloudprint",
+    "printing",
+    "pdf",
+    "label-printer",
+    "zpl"
+  ],
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "check": "node scripts/generate.mjs --check",
+    "test": "node --test",
+    "prepack": "npm run check && npm test"
+  }
+}
