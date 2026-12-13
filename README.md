@@ -24,6 +24,13 @@ npm install @cloudprint/sdk
 
 The SDK requires Node.js 22 or later, includes TypeScript declarations, and has no runtime dependencies. With CommonJS, use `const { CloudPrintClient } = require('@cloudprint/sdk')`.
 
+## Guides
+
+- [Print ZPL labels from Node.js](https://github.com/cloudprint-me/cloudprint-node-sdk/blob/main/guides/en/print-zpl-labels.md)
+- [PrintNode alternative for Node.js](https://github.com/cloudprint-me/cloudprint-node-sdk/blob/main/guides/en/printnode-alternative.md)
+- [Google Cloud Print alternative for Node.js](https://github.com/cloudprint-me/cloudprint-node-sdk/blob/main/guides/en/google-cloud-print-alternative.md)
+- [Read the guides in your language](https://github.com/cloudprint-me/cloudprint-node-sdk/blob/main/guides/README.md)
+
 ## Before you print
 
 <img src="https://cdn.jsdelivr.net/npm/@cloudprint/sdk@0.1.1/docs-images/agent-setup.jpg" alt="A computer connects to CloudPrint and sends jobs to its local printer" width="300">

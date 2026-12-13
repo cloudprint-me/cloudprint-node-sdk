@@ -1,6 +1,6 @@
 {
   "name": "@cloudprint/sdk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Official CloudPrint SDK for Node.js. Print PDFs and RAW labels, track print jobs, and manage customer accounts.",
   "homepage": "https://cloudprint.me/",
   "license": "MIT",
